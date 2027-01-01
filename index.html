@@ -994,7 +994,7 @@ section.vis { opacity: 1; transform: none; }
           <ul class="pcard-bullets">
             <li>Engineered firmware + Python host software for a wearable ring enabling hands-free cursor control via 6-axis IMU gesture recognition at ~100 Hz</li>
             <li>BLE NUS pipeline streams 14-byte IMU packets to host; complementary filter fuses accel + gyro data to compute stable pitch/roll/yaw</li>
-            <li>16-gesture FSM across 3 modes (cursor navigation, gesture typing, rehab tracking) with exponential smoothing to reduce jitter to &lt;15 ms perceived latency</li>
+            <li>16-gesture FSM across 4 modes (cursor navigation, gesture typing, presentation control, rehab tracking) with exponential smoothing to reduce jitter to &lt;15 ms perceived latency</li>
             <li>Rehabilitation mode exports timestamped motion JSON, structured for downstream physical therapy dashboards and ROM (range-of-motion) analytics</li>
             <li>Led cross-functional team as Software Lead: owned full stack from BLE driver to desktop UI and authored system user manual</li>
           </ul>
@@ -1007,7 +1007,7 @@ section.vis { opacity: 1; transform: none; }
           <div class="pcard-expand-content">
             <div class="pcard-expand-inner">
               <p>EngineeRing is a wearable smart ring that enables hands-free computer interaction and rehabilitation motion tracking through real-time gesture recognition. The hardware pairs a 6-axis IMU (accelerometer + gyroscope) with a BLE-enabled microcontroller, streaming 14-byte motion packets to a Python host application at approximately 100 Hz via the Nordic UART Service (NUS). On the host side, a complementary filter fuses accelerometer and gyroscope data to compute stable orientation angles (pitch, roll, yaw), while an exponential smoothing layer eliminates jitter and prevents cursor instability during slow or transitional gestures, targeting a perceived input latency under 15 ms.</p>
-              <p>As Software Lead, I owned the full software stack: BLE firmware communication, packet parsing, signal processing pipeline, gesture classification FSM, and the desktop UI. A finite state machine classifies 16 distinct gestures mapped across three operational modes (cursor navigation, gesture typing, and rehabilitation tracking) with dynamic mode switching. The rehabilitation mode captures timestamped 6-DoF motion snapshots and exports them as structured JSON reports, providing a data artifact designed to feed into physical therapy dashboards or range-of-motion (ROM) analytics tools. I also coordinated cross-functional integration with the hardware team and authored the complete user manual and technical documentation for the system.</p>
+              <p>As Software Lead, I owned the full software stack: BLE firmware communication, packet parsing, signal processing pipeline, gesture classification FSM, and the desktop UI. A finite state machine classifies 16 distinct gestures mapped across four operational modes (cursor navigation, gesture typing, presentation control, and rehabilitation tracking) with dynamic mode switching. The rehabilitation mode captures timestamped 6-DoF motion snapshots and exports them as structured JSON reports, providing a data artifact designed to feed into physical therapy dashboards or range-of-motion (ROM) analytics tools. I also coordinated cross-functional integration with the hardware team and authored the complete user manual and technical documentation for the system.</p>
               <div class="pcard-diagram">
                 <p class="diagram-label">System Architecture</p>
                 <div class="diagram-flow">
@@ -1017,9 +1017,9 @@ section.vis { opacity: 1; transform: none; }
                   <div class="diagram-arrow">→</div>
                   <div class="diagram-block"><span class="block-title">Sensor Fusion</span><span class="block-detail">Complementary filter → pitch/roll/yaw</span></div>
                   <div class="diagram-arrow">→</div>
-                  <div class="diagram-block"><span class="block-title">Gesture FSM</span><span class="block-detail">16 gestures × 3 modes</span></div>
+                  <div class="diagram-block"><span class="block-title">Gesture FSM</span><span class="block-detail">16 gestures × 4 modes</span></div>
                   <div class="diagram-arrow">→</div>
-                  <div class="diagram-block"><span class="block-title">OS Input / Rehab</span><span class="block-detail">Cursor · Typing · JSON report</span></div>
+                  <div class="diagram-block"><span class="block-title">OS Input / Rehab</span><span class="block-detail">Cursor · Typing · Slides · JSON report</span></div>
                 </div>
               </div>
             </div>
