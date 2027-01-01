@@ -26,4 +26,4 @@ Built with vanilla HTML, CSS, and JavaScript. No frameworks; this was a delibera
 ## Contact
 
 📧 [Reem.Alzouby@gmail.com](mailto:Reem.Alzouby@gmail.com)  
-💼 [linkedin.com/in/reem-awadd](https://linkedin.com/in/reem-awadd)
+💼 [linkedin.com/in/reemawadd](https://linkedin.com/in/reemawadd)
